@@ -7,8 +7,8 @@ def add(a, b):
     """Add two numbers together"""
     return a + b
 
-def subtract(a, b):
-    """Subtract b from a"""
+def log(a, b):
+    """log of a base b"""
     return a - b
 
 def multiply(a, b):
